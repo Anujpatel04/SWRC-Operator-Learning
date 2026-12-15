@@ -63,5 +63,3 @@ Each subset provides soil properties (including PSD percentiles) and water-reten
 - Python 3.10+ recommended  
 - PyTorch, NumPy, SciPy, pandas, scikit-learn  
 - (Optional) Optuna, SHAP for tuning / attribution workflows  
-
-Install PyTorch for your platform from [pytorch.org](https://pytorch.org), then the usual scientific stack.
