@@ -1,0 +1,16 @@
+{
+  "lr": 0.001908118816233957,
+  "weight_decay": 3.8867353685689105e-07,
+  "dropout": 0.03207786033093669,
+  "batch_size": 32,
+  "activation": "Tanh",
+  "lambda2": 0.41053174124225106,
+  "lambda_res": 0.29243577192696607,
+  "latent_p": 256,
+  "branch_hidden": 384,
+  "trunk_hidden": 192,
+  "trunk_n_layers": 4,
+  "n_fourier_h": 4,
+  "mixup_alpha": 0.11689120819453716,
+  "input_noise_std": 0.011210296297944365
+}

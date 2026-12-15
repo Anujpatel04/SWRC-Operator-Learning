@@ -23,7 +23,7 @@ OUTPUT_DIR = PROJECT_ROOT / "outputs" / "training"
 
 ENSEMBLE_CKPT = SAVED_MODEL_DIR / "pinn_swrc_ensemble.pt"
 SCALER_PKL = SAVED_MODEL_DIR / "scaler_X_swrc.pkl"
-BEST_HYPERPARAMS_JSON = SAVED_MODEL_DIR / "physics_informed_best_hyperparams.json"
+BEST_HYPERPARAMS_JSON = PROJECT_ROOT / "best_hyperparams.json"
 
 THETA_S_CKPT_NAME = "theta_s_deeponet_ensemble.pt"
 _THETA_S_CANDIDATES = [

@@ -1,0 +1,20 @@
+{
+  "hidden_dim": 224,
+  "num_blocks": 4,
+  "dropout": 0.03431001399075088,
+  "activation": "tanh",
+  "theta_s_ceiling": true,
+  "batch_size": 32,
+  "learning_rate": 0.0020455765227031346,
+  "weight_decay": 1.984205285481314e-06,
+  "optimizer": "adamw",
+  "num_epochs": 800,
+  "patience": 120,
+  "use_mixup": false,
+  "mixup_alpha": 0.0,
+  "gradient_clip": 1.0,
+  "monotonicity_weight": 0.05,
+  "smoothness_weight": 0.01,
+  "theta_min_weight": 0.05,
+  "n_ensemble_models": 5
+}
